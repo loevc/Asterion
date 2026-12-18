@@ -17,10 +17,16 @@ func Classify(n int) string {
 
 // 02：用 for 累加 1..n；n <= 0 返回 0。假设结果不溢出 int。
 func SumTo(n int) int {
-	panic("TODO SumTo")
+	sum := 0
+	for i := 1; i <= n; i++ {
+		sum += i
+	}
+	return sum
 }
 
 // 03：返回 UTF-8 字节数与 rune 数。用 range 统计后者。
 func TextSize(s string) (bytes int, runes int) {
-	panic("TODO TextSize")
+	bytes = len(s)
+	runes = len([]rune(s))
+	return bytes, runes
 }
